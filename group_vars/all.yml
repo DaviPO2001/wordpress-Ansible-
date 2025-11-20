@@ -1,0 +1,6 @@
+---
+wp_bd_name: "wordpress_db"
+wp_bd_user: "wordpress_user"
+wp_bd_senha: "011495"
+
+

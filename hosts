@@ -1,0 +1,6 @@
+[wordpress]
+192.168.18.149 ansible_user=delta1 ansible_ssh_private_key_file='/home/davi/ansible/delta1'
+
+
+[mysql]
+192.168.18.150 ansible_user=delta2 ansible_ssh_private_key_file='/home/davi/ansible/delta2'
