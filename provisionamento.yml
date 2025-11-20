@@ -7,7 +7,7 @@
   
 - hosts: GLPI
   roles:
-  - GLPI
+
   tags: glpi
   become: yes
 
