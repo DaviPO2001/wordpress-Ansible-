@@ -14,15 +14,15 @@
           remote_src: yes
         become: yes                       #YES: faz o processo apenas na maquina que será instalado.
       
-      - name: copiando o arquivo wordpress.conf e colando em cima do na pasta padrão do apache2                                    #NOT: instala e descompacta na maquina do ansible e distribui para outra
+      - name: copiando o arquivo web.conf.j2 e colando em cima do na pasta padrão do apache2                                    #NOT: instala e descompacta na maquina do ansible e distribui para outra
         ansible.builtin.template:
-          src: templates/wordpress.conf.j2
+          src: templates/web.conf.j2
           dest: /etc/apache2/sites-available/000-default.conf
         notify: reiniciando o apache2
         become: yes
       
 
-      - name: copiando o arquivo wordpress.conf e colando em cima do na pasta padrão do apache2                                    #NOT: instala e descompacta na maquina do ansible e distribui para outra
+      - name: copiando o arquivo de configuração de exemplo para wp-config.php                                    #NOT: instala e descompacta na maquina do ansible e distribui para outra
         ansible.builtin.copy:
           src: "{{wp_dir}}wp-config-sample.php"
           dest: "{{wp_dir}}wp-config.php"
